@@ -2,9 +2,7 @@
 
 ## Current Status
 
-::: danger UNAUDITED
-LatticeKeep has not undergone a formal security audit. It is intended for Stellar Testnet use only. **Do not use with real funds.**
-:::
+LatticeKeep is currently deployed on the Stellar Testnet (Protocol 30 / CAP-87). The contracts and SDK have not undergone a third-party security audit. The `@noble/post-quantum` JavaScript library used for ML-DSA signing in the SDK is not constant-time and has not been independently audited for ML-DSA.
 
 ## Threat Model
 
@@ -20,7 +18,7 @@ LatticeKeep has not undergone a formal security audit. It is intended for Stella
 
 - **Compromised runtime environment:** If the machine running the SDK or app is compromised, keys in memory are exposed.
 - **Side-channel attacks on ML-DSA:** The `@noble/post-quantum` library is a JavaScript implementation that is **not constant-time**. See below.
-- **Smart contract bugs:** The contracts are unaudited and may contain vulnerabilities.
+- **Smart contract bugs:** The contracts have not been audited by a third party and may contain vulnerabilities.
 - **Soroban runtime bugs:** LatticeKeep relies on the correctness of the Soroban VM and its ML-DSA host functions.
 
 ## `@noble/post-quantum` Caveat

@@ -79,7 +79,7 @@ export default defineConfig({
       provider: "local",
     },
     footer: {
-      message: "TESTNET ONLY — UNAUDITED — NO REAL FUNDS",
+      message: "Deployed on Stellar Testnet (Protocol 30)",
       copyright: "MIT License",
     },
   },

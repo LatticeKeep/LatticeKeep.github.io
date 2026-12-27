@@ -30,7 +30,3 @@ features:
   - title: Guardian Recovery
     details: ML-DSA-backed key recovery with owner veto window and lockout prevention.
 ---
-
-::: warning TESTNET ONLY
-LatticeKeep is unaudited and intended for Stellar Testnet use only. Do not use with real funds. The ML-DSA implementation via `@noble/post-quantum` is not constant-time JavaScript.
-:::
