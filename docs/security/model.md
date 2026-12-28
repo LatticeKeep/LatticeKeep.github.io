@@ -45,8 +45,13 @@ For production use, ML-DSA signing should be performed in a constant-time native
 If you discover a security vulnerability, please report it responsibly:
 
 1. **Do not** open a public GitHub issue
-2. Email the maintainers directly (see `SECURITY.md` in each repository)
+2. Use GitHub Private Vulnerability Reporting on the affected repository:
+   - [Contracts](https://github.com/LatticeKeep/latticekeep-contracts/security/advisories/new)
+   - [SDK](https://github.com/LatticeKeep/latticekeep-sdk/security/advisories/new)
+   - [App](https://github.com/LatticeKeep/latticekeep-app/security/advisories/new)
 3. Allow reasonable time for a fix before public disclosure
+
+**Maintainer:** [@Mayorjeff](https://github.com/Mayorjeff)
 
 ## Security Invariants
 

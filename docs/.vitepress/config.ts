@@ -22,7 +22,7 @@ export default defineConfig({
           },
           {
             text: "SDK API Reference",
-            link: "https://latticekeep.github.io/latticekeep-sdk/",
+            link: "/api/",
           },
           {
             text: "GitHub Org",
